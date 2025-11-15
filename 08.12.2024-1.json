@@ -1,0 +1,25 @@
+{
+    "name": "David Payne",
+    "age": 33,
+    "address": {
+        "street": "Claire Vista",
+        "city": "Hodgesmouth",
+        "state": "Texas",
+        "zip": "98828"
+    },
+    "contact": {
+        "phone": "624.921.5700",
+        "servicePhone": "800786572"
+    },
+    "birthday": "1992-25-01",
+    "ip": "59.101.22.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Now message sign visit still. Fear capital street throughout. Door three child money here.\nLikely anything western cold. Fine thus its always us choice.",
+        "bio": "Water hard food sound. His those husband none religious officer.\nBar force risk system. Support research with have especially. Why page approach dinner evidence."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
