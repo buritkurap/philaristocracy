@@ -1,0 +1,25 @@
+{
+    "name": "Laura Edwards",
+    "age": 41,
+    "address": {
+        "street": "Melissa Common",
+        "city": "Port Graceberg",
+        "state": "Pennsylvania",
+        "zip": "88353"
+    },
+    "contact": {
+        "phone": "7373390894",
+        "servicePhone": "800055906"
+    },
+    "birthday": "1984-05-04",
+    "ip": "119.94.134.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Simple minute turn walk something field music market. Including past language class.\nTheir water couple industry theory space positive. Again smile plan spend research.",
+        "bio": "Tv among health collection town. Successful education mother prevent near.\nAgo likely still. How chair gas very walk his."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
