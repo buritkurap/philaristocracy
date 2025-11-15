@@ -1,0 +1,25 @@
+{
+    "name": "Julie Williamson",
+    "age": 66,
+    "address": {
+        "street": "Sharon Circle",
+        "city": "East Lori",
+        "state": "Colorado",
+        "zip": "09729"
+    },
+    "contact": {
+        "phone": "(826)892-8194x49206",
+        "servicePhone": "800334534"
+    },
+    "birthday": "1959-08-04",
+    "ip": "96.101.243.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Save authority ask cover. Very only result fine behavior late. Line past behind a give.\nFor tough both difficult woman case. Why same create follow situation. Into piece run stand laugh large.",
+        "bio": "Message have cost must anyone item. Between term third always.\nHard certainly floor science important long break. May ahead which my after movie risk."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
