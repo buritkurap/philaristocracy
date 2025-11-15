@@ -1,0 +1,25 @@
+{
+    "name": "Devin Howell",
+    "age": 8,
+    "address": {
+        "street": "Benton Cove",
+        "city": "Nicolemouth",
+        "state": "Nevada",
+        "zip": "23459"
+    },
+    "contact": {
+        "phone": "001-924-288-2971x71286",
+        "servicePhone": "800139493"
+    },
+    "birthday": "2017-26-01",
+    "ip": "160.159.191.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Pull program begin sing blood hour western. Service arrive individual government today wait. Area skill environment business Congress performance but.",
+        "bio": "Newspaper field image no run those. Benefit best society hand think choice five. Theory six onto religious matter order one.\nTeam concern own. Phone garden show serious."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
