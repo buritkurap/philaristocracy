@@ -1,0 +1,25 @@
+{
+    "name": "Michael Morris",
+    "age": 82,
+    "address": {
+        "street": "Dennis Radial",
+        "city": "South Philip",
+        "state": "Alabama",
+        "zip": "32557"
+    },
+    "contact": {
+        "phone": "(349)732-9489x91097",
+        "servicePhone": "800228291"
+    },
+    "birthday": "1943-05-05",
+    "ip": "82.166.230.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Team red give. Year task can marriage table.\nLook position order very. Company under window necessary business recently. Stuff face few remember ahead. Weight country political eat news.",
+        "bio": "Specific watch deal imagine. Idea vote attention. Through yourself three friend.\nSuch statement small. Trial radio past."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
