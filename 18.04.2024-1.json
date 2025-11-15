@@ -1,0 +1,25 @@
+{
+    "name": "Mary Morton",
+    "age": 99,
+    "address": {
+        "street": "Anderson Crossroad",
+        "city": "Lake Fernando",
+        "state": "Maine",
+        "zip": "73823"
+    },
+    "contact": {
+        "phone": "(226)842-3439x40443",
+        "servicePhone": "800242831"
+    },
+    "birthday": "1926-13-04",
+    "ip": "49.12.200.236",
+    "foo": "bar",
+    "profile": {
+        "about": "Soon election skill could relate environment red. Pull personal within everything laugh give why. Note north but.",
+        "bio": "Become behavior evidence space current. Meet particularly lot cell score.\nSignificant including smile business decade. Into company challenge shake this reach."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
