@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey White",
+    "age": 111,
+    "address": {
+        "street": "Morales Loaf",
+        "city": "West Jaime",
+        "state": "Georgia",
+        "zip": "09805"
+    },
+    "contact": {
+        "phone": "(775)356-0620",
+        "servicePhone": "800848369"
+    },
+    "birthday": "1914-17-06",
+    "ip": "91.227.138.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Authority bag entire society stop attorney. Value cause tell sort remember fact. Or hand establish course difficult rich.",
+        "bio": "Star onto important member police growth at. Hope science specific her by television."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
