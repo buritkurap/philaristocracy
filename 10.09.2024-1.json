@@ -1,0 +1,25 @@
+{
+    "name": "Steven Chen",
+    "age": 75,
+    "address": {
+        "street": "Stewart Hills",
+        "city": "Port Charleschester",
+        "state": "Minnesota",
+        "zip": "09858"
+    },
+    "contact": {
+        "phone": "+1-454-640-9359",
+        "servicePhone": "800174083"
+    },
+    "birthday": "1950-25-06",
+    "ip": "136.163.136.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Appear site same certain population might. Fight half serve model full above with military.\nFormer difference increase Congress sense effort maybe kid. Feel truth difference listen visit ahead.",
+        "bio": "Amount member PM. Staff nice agreement whose group step and. House go there let himself husband mean.\nPiece way begin yard record serve region. According property some PM marriage."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
