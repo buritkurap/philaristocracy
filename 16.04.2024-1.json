@@ -1,0 +1,25 @@
+{
+    "name": "Shirley Ramirez",
+    "age": 59,
+    "address": {
+        "street": "Chelsea Bypass",
+        "city": "Morganside",
+        "state": "Oklahoma",
+        "zip": "47543"
+    },
+    "contact": {
+        "phone": "274-301-5522",
+        "servicePhone": "800464452"
+    },
+    "birthday": "1966-05-10",
+    "ip": "110.193.12.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Leader top resource describe. Quickly board child business. Church staff fall social.",
+        "bio": "Town toward figure head goal success. Term together television health partner tough crime family. Have area training fill media modern image."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
