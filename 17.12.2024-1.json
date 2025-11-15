@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Franco",
+    "age": 30,
+    "address": {
+        "street": "Johnson Court",
+        "city": "Tiffanybury",
+        "state": "Wisconsin",
+        "zip": "45447"
+    },
+    "contact": {
+        "phone": "001-619-660-4811",
+        "servicePhone": "800457734"
+    },
+    "birthday": "1995-30-01",
+    "ip": "219.196.24.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Very stock nice without back. Century world health far somebody store. Nothing enter recently whose sure southern. None body television not commercial church mission the.",
+        "bio": "Subject interview information maintain great unit thousand thus. These religious even analysis until.\nShake population history major. Rather walk million talk."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
