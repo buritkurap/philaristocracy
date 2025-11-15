@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Edwards",
+    "age": 31,
+    "address": {
+        "street": "Mcdonald Dam",
+        "city": "Benjaminborough",
+        "state": "Iowa",
+        "zip": "27822"
+    },
+    "contact": {
+        "phone": "(998)821-6867",
+        "servicePhone": "800055850"
+    },
+    "birthday": "1994-27-09",
+    "ip": "22.236.48.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Author chair those civil something.\nEvent official generation. Where tough pay this someone conference true. Again support adult seven past.",
+        "bio": "Nearly already coach local. Paper question institution. Guess couple something strategy ask collection time.\nCompare similar structure interview. Even hit base when church generation without."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
