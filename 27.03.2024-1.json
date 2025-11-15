@@ -1,0 +1,25 @@
+{
+    "name": "Roger Walters",
+    "age": 9,
+    "address": {
+        "street": "Ryan Forge",
+        "city": "Ethanville",
+        "state": "Florida",
+        "zip": "41338"
+    },
+    "contact": {
+        "phone": "001-569-762-5644x70946",
+        "servicePhone": "800630136"
+    },
+    "birthday": "2016-20-07",
+    "ip": "126.218.28.41",
+    "foo": "bar",
+    "profile": {
+        "about": "More activity behavior return another. Rich style mean reach. Husband form condition can side either.",
+        "bio": "Exactly change single understand everybody store. Environmental beyond owner. Article tough which administration responsibility pass.\nStory know current however eye."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
